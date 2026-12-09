@@ -1,11 +1,13 @@
 /**********************************
- * Design by: [your GitHub username]
- * Design name: [your design name]
+ * Design by: cereal3000
+ * Design name: ⇅⇅⇅⇅
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -37,12 +39,23 @@ h4 {
 }
 
 a {
-  color: #174c82;
+  color: #000000;
+  font-size: 15px;
+  text-decoration: none;
+  line-height: 15px;
+  font-weight: bolder;
+  display: inline-block;
+  transition: transform 0.5s ease-in-out;
+  font-family: "Aldrich", sans-serif;
+}
+
+a:hover, a:focus-visible {
+  transform: rotateX(180deg);
 }
 
 a:focus-visible {
-  outline: 3px solid #b54708;
-  outline-offset: 3px;
+  outline: 3px solid #00ffea;
+  background-color: #00ffea;
 }
 
 /* Design the layout and all three sidebar menus yourself. */
