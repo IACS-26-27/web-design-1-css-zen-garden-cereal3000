@@ -12,6 +12,15 @@
   box-sizing: border-box;
 }
 
+aside ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+aside li::before {
+  content: "⇨";
+}
+
 body {
   margin: 0;
   background: #e7efe7;
@@ -21,6 +30,7 @@ body {
   background-image: url(./assets/arrows.svg);
   background-attachment: fixed;
   background-size: 75% auto;
+  --menu-height: 250px;
 
 }
 
@@ -29,6 +39,7 @@ body {
   margin: auto;
   padding: 1rem;
   background: hsla(0, 0%, 100%, 0.75);
+  margin-top: calc(var(--menu-height) + 18px);
 }
 
 h1,
@@ -45,17 +56,37 @@ a {
   line-height: 15px;
   font-weight: bolder;
   display: inline-block;
+
+}
+
+aside li a {
   transition: transform 0.5s ease-in-out;
   font-family: "Aldrich", sans-serif;
 }
 
-a:hover, a:focus-visible {
+aside li:hover a {
   transform: rotateX(180deg);
 }
 
 a:focus-visible {
   outline: 3px solid #00ffea;
   background-color: #00ffea;
+}
+
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.85);
+  width: 100%;
+  padding-bottom: 20px;
+}
+
+aside .wrapper {
+  height: var(--menu-height);
+  display: flex;
+  justify-content: space-evenly;
+  overflow-y: auto;
 }
 
 /* Design the layout and all three sidebar menus yourself. */
